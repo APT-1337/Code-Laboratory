@@ -1,4 +1,4 @@
-// Write a program to fill a 3*3 matrix with order numbers.
+// Write a program to fill a 3*3 matrix with ordered numbers.
 
 
 
