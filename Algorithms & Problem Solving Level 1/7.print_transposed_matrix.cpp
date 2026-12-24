@@ -1,3 +1,4 @@
+// // Write a program to fill a 3*3 matrix with ordered numbers, and print it ,then transpose the matrix and print it .
 
 
 
