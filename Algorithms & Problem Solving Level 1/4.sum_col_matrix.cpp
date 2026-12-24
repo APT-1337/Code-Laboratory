@@ -64,7 +64,7 @@ int main() {
 
     printArray(arr);
 
-    cout << "\nRow sum:" << endl;
+    cout << "\nCol sum:" << endl;
 
     sum_array_col(arr);
 
