@@ -59,7 +59,7 @@ int main() {
     printArray(arr);
 
 
-    cout<<"Print transpose  matrix: "<<endl;
+    cout<<"Print transposed  matrix: "<<endl;
     print_transpse_Array(arr);
     return 0;
 }
