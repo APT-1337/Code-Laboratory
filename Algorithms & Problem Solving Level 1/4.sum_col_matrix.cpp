@@ -34,7 +34,7 @@ void printArray(int arr[3][3]) {
 }
 
 
-void sum_array_row(int arr[3][3]) {
+void sum_array_col(int arr[3][3]) {
 
     int sum = 0;
     for (int i = 0; i < 3; i++) {
@@ -66,7 +66,7 @@ int main() {
 
     cout << "\nRow sum:" << endl;
 
-    sum_array_row(arr);
+    sum_array_col(arr);
 
     return 0;
 }
