@@ -21,29 +21,21 @@ void printArray(int arr[3][3]) {
     }
 }
 
-void search_matrix(int arr[3][3], int num) {
+bool search_matrix(int arr[3][3], int num) {
 
-    bool result = false;
 
     for (int i = 0; i < 3; i++) {
         for (int j = 0; j < 3; j++) {
 
-            if (num == arr[i][j]) {
-                cout << "The number exists in the matrix.\n";
-                result = true;
-                break;
+            if ( arr[i][j] == num) {
+                return true;
             }
         }
 
-        if (result) {
-            break;
-        }
+       
     }
-
-    if (!result) {
-        cout << "The number does not exist in the matrix.\n";
+        return false;
     }
-}
 
 int main() {
     
@@ -62,7 +54,12 @@ int main() {
     cout << "\nMatrix1:\n";
     printArray(arr);
 
-    search_matrix(arr,num);
+    if(search_matrix(arr,num)){
+        cout<< "The number is exist...\n";
+    }
+    else{
+        cout<<"The number is not exist ...\n";
+    }
 
     return 0;
 }
